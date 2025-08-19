@@ -1,6 +1,6 @@
-# Bubble and Radix Sort
+# Bucket and Radix Sort
 
-This repo contains implementations of Bubble Sort for slices of u8, u16, and i16 and Redix Sort for slices of u32 and i32.
+This repo contains implementations of Bucket Sort for slices of u8, u16, and i16 and Redix Sort for slices of u32 and i32.
 
 It is possible to implement Radix Sort for f32, but I haven't done it yet.
 
