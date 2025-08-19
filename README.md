@@ -1,8 +1,8 @@
-# Bubble and Radix Search
+# Bubble and Radix Sort
 
-This repo contains implementations of Bubble Sort for slices of u8, u16, and i16 and Redix Search for slices of u32 and i32.
+This repo contains implementations of Bubble Sort for slices of u8, u16, and i16 and Redix Sort for slices of u32 and i32.
 
-It is possible to implement Radix Search for f32, but I haven't done it yet.
+It is possible to implement Radix Sort for f32, but I haven't done it yet.
 
 This repo was inspired by this video: [https://www.youtube.com/watch?v=Y95a-8oNqps](https://www.youtube.com/watch?v=Y95a-8oNqps)
 
@@ -31,3 +31,11 @@ assert_eq!(a.radix_sort(), [100000, 200000, 300000]);
 let b: [u8; 3] = [3, 2, 1];
 assert_eq!(b.bucket_sort(), [1, 2, 3]);
 ```
+
+# Tests
+
+`cargo run test`
+
+# Documentation
+
+`cargo doc --open`
